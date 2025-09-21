@@ -1,0 +1,203 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Page-1" id="vCHaF59EjX6kQotD1-Z4">
+    <mxGraphModel dx="868" dy="446" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="HUxef5ydmrBVYJtFZuZm-1" value="Клиент API" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="130" y="140" width="100" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="HUxef5ydmrBVYJtFZuZm-2" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="HUxef5ydmrBVYJtFZuZm-1" vertex="1">
+          <mxGeometry x="45" y="60" width="10" height="250" as="geometry" />
+        </mxCell>
+        <mxCell id="HUxef5ydmrBVYJtFZuZm-5" value="MES API" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="310" y="140" width="100" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="HUxef5ydmrBVYJtFZuZm-6" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="HUxef5ydmrBVYJtFZuZm-5" vertex="1">
+          <mxGeometry x="45" y="80" width="10" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="HUxef5ydmrBVYJtFZuZm-7" value="Запрос списка заказов" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" parent="1" source="HUxef5ydmrBVYJtFZuZm-2" target="HUxef5ydmrBVYJtFZuZm-6" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="285" y="230" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="270" y="220" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HUxef5ydmrBVYJtFZuZm-11" value="Redis" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="1" vertex="1">
+          <mxGeometry x="490" y="140" width="100" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="HUxef5ydmrBVYJtFZuZm-12" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="HUxef5ydmrBVYJtFZuZm-11" vertex="1">
+          <mxGeometry x="45" y="100" width="10" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-7" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="HUxef5ydmrBVYJtFZuZm-11">
+          <mxGeometry x="45" y="250" width="10" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-1" value="MES DB" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="680" y="140" width="100" height="320" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-2" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="zvvc5E9jS6tVQ8CLfPDA-1">
+          <mxGeometry x="45" y="180" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-3" value="Запрос списка заказов" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" edge="1" parent="1" source="HUxef5ydmrBVYJtFZuZm-6" target="HUxef5ydmrBVYJtFZuZm-12">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="240" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="370" y="240" />
+            </Array>
+            <mxPoint x="530" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-4" value="Список заказов" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=8 8;endFill=0;" edge="1" parent="1" target="HUxef5ydmrBVYJtFZuZm-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="535" y="270" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="460" y="270" />
+            </Array>
+            <mxPoint x="370" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-5" value="Запрос списка заказов" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" edge="1" parent="1" source="HUxef5ydmrBVYJtFZuZm-6" target="zvvc5E9jS6tVQ8CLfPDA-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="320" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="380" y="320" />
+            </Array>
+            <mxPoint x="720" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-6" value="Список заказов" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=8 8;endFill=0;" edge="1" parent="1" target="HUxef5ydmrBVYJtFZuZm-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="725" y="360" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="650" y="360" />
+            </Array>
+            <mxPoint x="370" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-8" value="Кэширование списка заказов" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endFill=0;" edge="1" parent="1" source="HUxef5ydmrBVYJtFZuZm-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="370" y="390" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="370" y="390" />
+            </Array>
+            <mxPoint x="535" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-9" value="Список заказов" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endFill=0;dashed=1;dashPattern=8 8;" edge="1" parent="1" target="HUxef5ydmrBVYJtFZuZm-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="355" y="289.67" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="280" y="289.67" />
+            </Array>
+            <mxPoint x="190" y="289.67" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-11" value="alt" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;recursiveResize=0;container=1;collapsible=0;width=50;fontSize=12;height=15;strokeWidth=1;fillColor=default;" vertex="1" parent="1">
+          <mxGeometry x="140" y="300" width="630" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-34" value="Ок" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=8 8;endFill=0;" edge="1" parent="zvvc5E9jS6tVQ8CLfPDA-11" target="HUxef5ydmrBVYJtFZuZm-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="395" y="120" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="342.5" y="120" />
+            </Array>
+            <mxPoint x="227.5" y="120" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="HUxef5ydmrBVYJtFZuZm-9" value="Список заказов" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endFill=0;dashed=1;dashPattern=8 8;" parent="zvvc5E9jS6tVQ8CLfPDA-11" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="215" y="140" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="140" y="140" />
+            </Array>
+            <mxPoint x="45" y="140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-12" value="Чтение списка заказов" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="120" y="90" width="180" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-13" value="Изменение статуса заказа" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=15;fontStyle=1" vertex="1" parent="1">
+          <mxGeometry x="120" y="520" width="200" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-14" value="Клиент API" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="120" y="570" width="100" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-15" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="zvvc5E9jS6tVQ8CLfPDA-14">
+          <mxGeometry x="45" y="60" width="10" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-16" value="MES API" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="300" y="570" width="100" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-17" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="zvvc5E9jS6tVQ8CLfPDA-16">
+          <mxGeometry x="45" y="80" width="10" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-18" value="Изменение статуса заказа" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=horizontal;curved=0;rounded=0;" edge="1" parent="1" source="zvvc5E9jS6tVQ8CLfPDA-15" target="zvvc5E9jS6tVQ8CLfPDA-17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="275" y="660" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="260" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-20" value="Redis" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="480" y="570" width="100" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-22" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="zvvc5E9jS6tVQ8CLfPDA-20">
+          <mxGeometry x="45" y="160" width="10" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-23" value="MES DB" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=0;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="1">
+          <mxGeometry x="670" y="570" width="100" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-24" value="" style="html=1;points=[];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;edgeStyle&quot;:&quot;elbowEdgeStyle&quot;,&quot;elbow&quot;:&quot;vertical&quot;,&quot;curved&quot;:0,&quot;rounded&quot;:0};" vertex="1" parent="zvvc5E9jS6tVQ8CLfPDA-23">
+          <mxGeometry x="45" y="100" width="10" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-26" value="Ок" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=8 8;endFill=0;" edge="1" parent="1" target="zvvc5E9jS6tVQ8CLfPDA-17" source="zvvc5E9jS6tVQ8CLfPDA-23">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="660" y="710" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="455" y="710" />
+            </Array>
+            <mxPoint x="360" y="710" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-27" value="Сохранение заказа" style="html=1;verticalAlign=bottom;endArrow=block;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;" edge="1" parent="1" source="zvvc5E9jS6tVQ8CLfPDA-17" target="zvvc5E9jS6tVQ8CLfPDA-24">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="365" y="670" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="365" y="670" />
+            </Array>
+            <mxPoint x="710" y="670" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-29" value="Сброс кэша по ключу" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;endFill=0;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="355" y="730" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="360" y="730" />
+            </Array>
+            <mxPoint x="525" y="730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-32" value="Ок" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=8 8;endFill=0;" edge="1" parent="1" source="zvvc5E9jS6tVQ8CLfPDA-17" target="zvvc5E9jS6tVQ8CLfPDA-15">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="330" y="760" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="277.5" y="760" />
+            </Array>
+            <mxPoint x="177.5" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zvvc5E9jS6tVQ8CLfPDA-33" value="Ок" style="html=1;verticalAlign=bottom;endArrow=open;edgeStyle=elbowEdgeStyle;elbow=vertical;curved=0;rounded=0;dashed=1;dashPattern=8 8;endFill=0;" edge="1" parent="1" target="zvvc5E9jS6tVQ8CLfPDA-17">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="522.5" y="750" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="470" y="750" />
+            </Array>
+            <mxPoint x="370" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

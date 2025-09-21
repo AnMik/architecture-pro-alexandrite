@@ -33,8 +33,8 @@ kubectl apply -f k8s/jaeger-instance.yaml
 ### 4. Сборка и деплой сервисов
 ```bash
 # Сборка образов
-minikube image build -t service-a:latest services/service-a/
-minikube image build -t service-b:latest services/service-b/
+docker build -t service-a:latest services/service-a/
+docker build -t service-b:latest services/service-b/
 
 # Развертывание
 kubectl apply -f k8s/services.yaml
